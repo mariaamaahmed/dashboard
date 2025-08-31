@@ -1,0 +1,206 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+body {
+    background-color: #f4f7fc;
+}
+.content {
+    display: flex; /* ✅ خلي العناصر بجانب بعض */
+    min-height: 100vh;
+}
+.logo{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.logmenu {
+    width: 220px;
+    background-color: #2f3b52;
+    color: #fff;
+    padding: 20px 10px;
+    flex-shrink: 0;
+}
+.logmenu .logo img {
+    width: 80px;
+    border-radius: 50%;
+}
+.logmenu .logo h2 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.logmenu .menu ul {
+    list-style: none;
+}
+.logmenu .menu ul li {
+    margin: 15px 0;
+}
+.logmenu .menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+.logmenu .menu ul li a:hover {
+    background-color: #1e293b;
+}
+.container{
+    flex: 1px;
+    padding: 20px;
+}
+
+.date input[type="date"] {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+}
+.insight{
+display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+.bar_chart {
+    background-color: #fff;
+    flex: 1;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+.bar_chart span.material-symbols-outlined {
+    font-size: 36px;
+    color: #2f3b52;
+}
+.insight-text h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.insight-text p {
+    font-size: 14px;
+    color: #555;
+}
+.insight-progress {
+    position: relative;
+    width: 80px;
+    height: 80px;
+}
+
+.insight-progress svg {
+    transform: rotate(-90deg);
+    width: 100%;
+    height: 100%;
+}
+
+.insight-progress circle {
+    stroke-linecap: round;
+}
+
+.progress-value {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: bold;
+}
+.recent-orders {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.recent-orders table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.recent-orders th, .recent-orders td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.recent-orders th {
+    background-color: #f4f7fc;
+}
+
+
+.recent {
+    width: 250px;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+}
+
+.personality-text {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.personality-text img {
+    width: 60px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.personality-icons .icon {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.personality-icons .icon a {
+    text-decoration: none;
+    color: #2f3b52;
+    font-weight: 500;
+}
+.personality-icons .icon a:hover {
+    color: #1e293b;
+}
+.personality-icons .icon span {
+    color: #888;
+}
+.personality-icons .icon span.material-symbols-outlined {
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+body.dark {
+    background-color: #222; /* خلفية عامة */
+    color: #111111;             /* اللون العام للنصوص */
+}
+
+/* نصوص داخل كروت أو sidebar */
+.bar_chart, .recent-orders, .recent, .logmenu {
+    background-color: #2f3b52; /* خلي الكروت ظاهرة في الوضع الليلي */
+    color: #fff;                /* نصوص الكروت ظاهرة */
+}
+
+/* نصوص خاصة */
+.bar_chart h3, .bar_chart p, .recent-orders th, .recent-orders td, .personality-text h3, .personality-text p, .personality-icons .icon a, .personality-icons .icon p {
+    color: #131212;
+}
+.toggle span {
+    cursor: pointer;
+    font-size: 28px;
+    margin-right: 10px;
+    transition: transform 0.2s;
+}
+
+.toggle span:hover {
+    transform: scale(1.2);
+}

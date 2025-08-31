@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+</head>
+<body>
+    <div class="content"> <!-- ✅ بداية المحتوى الرئيسي -->
+
+        <div class="logmenu">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="Logo">
+                <h2>Dashboard</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="#"><span class="material-symbols-outlined">dashboard</span> dashboard</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">person</span> customer</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">order_approve</span> orders</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">analytics</span> analytics</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">mail</span> message</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">report</span> report</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">settings</span> settings</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">group</span> add person</a></li>
+                    <li><a href="#"><span class="material-symbols-outlined">logout</span> logout</a></li>
+                </ul>
+            </div>
+        </div> <!-- ✅ نهاية القائمة الجانبية -->
+
+        <div class="container"> <!-- ✅ بداية القسم الرئيسي -->
+            <div class="date">
+                <input type="date" id="date" name="date">
+            </div>
+
+            <div class="insight">
+                <div class="bar_chart">
+                    <span class="material-symbols-outlined">bar_chart</span>
+                    <div class="insight-text">
+                        <div class="insight-title">
+                            <h3>Customers</h3>
+                            <p>1500</p>
+                        </div>
+                    </div>
+                    <div class="insight-progress">  
+                        <svg>
+                            <circle cx="38" cy="38" r="36" stroke-width="10" stroke="#e6e6e6" fill="none"></circle>
+                        </svg>
+                        <div class="progress-value">
+                            <span>75%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bar_chart">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <div class="insight-text">
+                        <div class="insight-title">
+                            <h3>Orders</h3>
+                            <p>1200</p>
+                        </div>
+                    </div>
+                    <div class="insight-progress">  
+                        <svg>
+                            <circle cx="38" cy="38" r="36" stroke-width="10" stroke="#e6e6e6" fill="none"></circle>
+                        </svg>
+                        <div class="progress-value">
+                            <span>81%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bar_chart">
+                    <span class="material-symbols-outlined">analytics</span>
+                    <div class="insight-text">
+                        <div class="insight-title">
+                            <h3>Analytics</h3>
+                            <p>95%</p>
+                        </div>
+                    </div>
+                    <div class="insight-progress">  
+                        <svg>
+                            <circle cx="38" cy="38" r="36" stroke-width="10" stroke="#e6e6e6" fill="none"></circle>
+                        </svg>
+                        <div class="progress-value">
+                            <span>95%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recent-orders">
+                <h3>Recent Orders</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer Name</th>
+                            <th>Product</th>
+                            <th>Quantity</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1001</td>
+                            <td>John Doe</td>
+                            <td>Smartphone</td>
+                            <td>2</td>
+                            <td>Shipped</td>
+                        </tr>
+                        <tr>
+                            <td>1002</td>
+                            <td>Jane Smith</td>
+                            <td>Laptop</td>
+                            <td>1</td>
+                            <td>Processing</td>
+                        </tr>
+                        <tr>
+                            <td>1003</td>
+                            <td>Mike Johnson</td>
+                            <td>Headphones</td>
+                            <td>5</td>
+                            <td>Delivered</td>
+                        </tr>
+                        <tr>
+                            <td>1004</td>
+                            <td>Emily Davis</td>
+                            <td>Smartwatch</td>
+                            <td>3</td>
+                            <td>Cancelled</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div> <!-- ✅ نهاية القسم الرئيسي -->
+
+        <div class="recent"> <!-- ✅ بداية القسم الجانبي -->
+            <div class="personality">
+                <div class="toggle">
+                    <span class="material-symbols-outlined moon">bedtime</span>  
+                    <span class="material-symbols-outlined sun">clear_day</span> 
+
+                </div>
+                <div class="personality-text">
+                    <h3>Hey, Mariam</h3>
+                    <img src="images/person.png" alt="Personality Image">
+                    <p>Admin</p>
+                </div>
+                <div class="personality-icons">
+                    <h2>Percent Order</h2>
+                    <div class="icon">
+                        <a><span class="material-symbols-outlined">person</span> Person</a>
+                        <p>1500</p>
+                    </div>
+                    <div class="icon">
+                        <a><span class="material-symbols-outlined">shopping_cart</span> Shopping Cart</a>
+                        <p>1200</p>
+                    </div>
+                    <div class="icon">
+                        <a><span class="material-symbols-outlined">analytics</span> Analytics</a>  
+                        <p>95%</p>
+                    </div>
+                    <div class="icon">
+                        <a><span class="material-symbols-outlined">report</span> Report</a> 
+                        <p>20</p>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- ✅ نهاية القسم الجانبي -->
+
+    </div> <!-- ✅ قفل المحتوى الرئيسي -->
+
+    <script src="script.js"></script>
+</body>
+</html>
